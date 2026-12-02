@@ -18,7 +18,5 @@
 
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
-- 💼 LinkedIn: (tidak ada)
+- 💼 GitHub: [github.com/JameOce](https://github.com/JameOce)
 ---
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jameoce&show_icons=true&theme=radical)
