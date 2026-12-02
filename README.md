@@ -21,4 +21,4 @@
 - 💼 LinkedIn: (tidak ada)
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JameOconer&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jameoce&show_icons=true&theme=radical)
