@@ -5,11 +5,10 @@
 - **Open Source Enthusiast** yang percaya pada kekuatan kolaborasi
 - Selalu antusias mempelajari teknologi baru dan berkontribusi ke komunitas
 
-## 🛠 Tech Stack
-
-### Game Development
+### 🛠 Tech Stack
 - **Lua** — LÖVE2D, dan scripting game
 - **JavaScript** — Web-based games dan tooling
+- **GDscript** — Godot Scripting
 
 ### Tools & Platform
 - LÖVE2D
@@ -18,5 +17,5 @@
 
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
-- 💼 GitHub: [github.com/JameOce](https://github.com/JameOce)
+- 💼 GitHub: [github.com/JameOce](https://github.com/Jameoce)
 ---
