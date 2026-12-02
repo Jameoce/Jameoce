@@ -1,14 +1,24 @@
 # Halo, saya Jame 👋
 
 ## 🧑‍💻 Tentang Saya
-- Game Developer
-- Open Source Enthusiast
+- **Game Developer** yang passionate dalam membangun pengalaman interaktif
+- **Open Source Enthusiast** yang percaya pada kekuatan kolaborasi
+- Selalu antusias mempelajari teknologi baru dan berkontribusi ke komunitas
 
 ## 🛠 Tech Stack
-- Lua & Javascript
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+### Game Development
+- **Lua** — LÖVE2D, dan scripting game
+- **JavaScript** — Web-based games dan tooling
+
+### Tools & Platform
+- LÖVE2D
+- Git / GitHub
+- Visual Studio Code
 
 ## 📬 Hubungi Saya
-- Email: jamesocconer9@gmail.com
+- 📧 Email: jamesocconer9@gmail.com
+- 💼 LinkedIn: (tidak ada)
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JameOconer&show_icons=true&theme=radical)
