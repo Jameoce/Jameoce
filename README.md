@@ -1,16 +1,14 @@
-## Hi there 👋
+# Halo, saya Jame 👋
 
-<!--
-**Jameoce/Jameoce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧑‍💻 Tentang Saya
+- Game Developer
+- Open Source Enthusiast
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Lua
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Statistik
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=username&show_icons=true)
+
+## 📬 Hubungi Saya
+- Email: jamesocconer9@gmail.com
