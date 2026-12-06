@@ -9,6 +9,7 @@
 - **Lua** — LÖVE2D, dan scripting game
 - **JavaScript** — Web-based games dan tooling
 - **GDscript** — Godot Scripting
+  <img src="https://skillicons.dev/icons?i=Lua, javascript, gdscript" />
 
 ### Tools & Platform
 - LÖVE2D
