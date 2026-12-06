@@ -10,7 +10,7 @@
 - **JavaScript** — Web-based games dan tooling
 - **GDscript** — Godot Scripting
 <br>
-  <img src="https://skillicons.dev/icons?i=lua, javascript, gdscript" />
+  <img src="https://skillicons.dev/icons?i=lua, javascript" />
 
 ### Tools & Platform
 - LÖVE2D
