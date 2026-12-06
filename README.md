@@ -17,5 +17,5 @@
 
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
-- 💼 GitHub: [github.com/JameOce](https://github.com/Jameoce)
+- 💼 GitHub: [github.com/Jameoce](https://github.com/Jameoce)
 ---
