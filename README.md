@@ -14,6 +14,8 @@
 - LÖVE2D
 - Git / GitHub
 - Visual Studio Code
+<br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
