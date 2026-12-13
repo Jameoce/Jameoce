@@ -8,6 +8,7 @@
 - **Lua** — LÖVE2D, dan scripting game
 - **JavaScript** — Web-based games dan tooling
 - **GDscript** — Godot Scripting
+- **Pawn** — SA:MP or OPEN.MP Scripting
 
 ### Tools & Platform
 - LÖVE2D
