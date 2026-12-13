@@ -3,7 +3,6 @@
 ## 🧑‍💻 Tentang Saya
 - **Game Developer** yang passionate dalam membangun pengalaman interaktif
 - **Open Source Enthusiast** yang percaya pada kekuatan kolaborasi
-- Selalu antusias mempelajari teknologi baru dan berkontribusi ke komunitas
 
 ### 🛠 Tech Stack
 - **Lua** — LÖVE2D, dan scripting game
