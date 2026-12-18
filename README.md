@@ -18,11 +18,24 @@
 <br>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
-<div align="center">
-  ![GitHub Streak](https://streak-stats.demolab.com?user=Jameoce&theme=tokyonight&hide_border=true)
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Jameoce&show_icons=true&theme=tokyonight" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jameoce&layout=compact&theme=tokyonight" height="180"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jameoce&theme=tokyonight"/>
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Jameoce&theme=tokyonight&no-frame=true&row=1"/>
+</p>
 
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
