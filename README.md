@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/github/followers/Jameoce?label=Followers&style=flat&color=70A5FD" alt="Followers"/>
 </p>
 
-🧑‍💻 About Me
+## 🧑‍💻 About Me
 
 I'm Jame, a passionate Game Developer interested in creating interactive experiences and building software.
 
@@ -19,20 +19,15 @@ I'm Jame, a passionate Game Developer interested in creating interactive experie
 - 🚀 Interested in Open Source and collaborative projects.
 - 🛠️ Enjoy building tools, systems, and game-related projects.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=lua,javascript,godot" />
 </p>
-Language| Usage
-Lua| LÖVE2D, Game Scripting
-JavaScript| Web Games, Development Tools
-GDScript| Godot Game Development
-Pawn| SA-MP / open.mp Scripting
 
-Game Development
+## Game Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=godot" />
@@ -44,22 +39,20 @@ Game Development
   <img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
 </p>
 
-📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Jameoce&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jameoce&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>🔥 Contribution Streak
+</p>
+
+## 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Jameoce&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jameoce&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
 </p>
 
-📬 Connect With Me
+## 📬 Connect With Me
 
 <p align="left">
   <a href="https://github.com/Jameoce">
