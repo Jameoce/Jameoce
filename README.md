@@ -19,6 +19,8 @@ I'm Jame, a passionate Game Developer interested in creating interactive experie
 - 🚀 Interested in Open Source and collaborative projects.
 - 🛠️ Enjoy building tools, systems, and game-related projects.
 
+---
+
 ## 🛠️ Tech Stack
 
 Programming Languages:
@@ -26,6 +28,8 @@ Programming Languages:
 <p>
   <img src="https://skillicons.dev/icons?i=lua,javascript,godot" />
 </p>
+
+---
 
 ## 🎮 Game Development
 
@@ -37,24 +41,31 @@ Develop games using:
   <img src="https://img.shields.io/badge/open.mp-2E8B57?style=for-the-badge" />
 </p>
 
+---
+
 ## 🛠️ Tools & Platforms
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux" />
 </p>
 
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Jameoce&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jameoce&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
+
+---
 
 ## 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Jameoce&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
+
+---
 
 ## 📬 Connect With Me
 
@@ -66,6 +77,8 @@ Develop games using:
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
+
+---
 
 <p align="center">
   <i>"Turning ideas into interactive experiences, one line of code at a time."</i>
