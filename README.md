@@ -40,7 +40,7 @@ Develop games using:
 ## 🛠️ Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,sublimetext" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux" />
 </p>
 
 ## 📊 GitHub Statistics
