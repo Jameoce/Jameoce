@@ -21,22 +21,26 @@ I'm Jame, a passionate Game Developer interested in creating interactive experie
 
 ## 🛠️ Tech Stack
 
-Programming Languages
+Programming Languages:
 
 <p>
   <img src="https://skillicons.dev/icons?i=lua,javascript,godot" />
 </p>
 
-## Game Development
+## 🎮 Game Development
+
+Develop games using:
 
 <p>
   <img src="https://skillicons.dev/icons?i=godot" />
   <img src="https://img.shields.io/badge/LÖVE2D-FF4D4D?style=for-the-badge&logo=love&logoColor=white" />
   <img src="https://img.shields.io/badge/open.mp-2E8B57?style=for-the-badge" />
-</p>Tools & Platforms
+</p>
+
+## 🛠️ Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,sublimetext" />
 </p>
 
 ## 📊 GitHub Statistics
