@@ -18,6 +18,12 @@
 <br>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
+## GitHub Statistics
+
+<div align="center">
+  ![GitHub Streak](https://streak-stats.demolab.com?user=Dayyrenn&theme=tokyonight&hide_border=true)
+</div>
+
 ## 📬 Hubungi Saya
 - 📧 Email: jamesocconer9@gmail.com
 - 💼 GitHub: [github.com/Jameoce](https://github.com/Jameoce)
